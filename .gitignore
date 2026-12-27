@@ -1,0 +1,15 @@
+# Never publish personal data
+*.db
+*.db-wal
+*.db-shm
+*.csv
+*.tsv
+*.eml
+secrets.json
+log.txt
+backups/
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
